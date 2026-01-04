@@ -1,5 +1,5 @@
 # BonkMC
-[![Better Stack Badge](https://uptime.betterstack.com/status-badges/v3/monitor/1yh14.svg)](https://uptime.betterstack.com/?utm_source=status_badge)
+[![Better Stack Badge](https://uptime.betterstack.com/status-badges/v3/monitor/1yh14.svg)](https://status.bonkmc.net/)
 
 Welcome to **BonkMC** — a vibrant, community-driven Minecraft server network offering a unique blend of Vanilla+ gameplay and engaging PvP experiences. Our mission is to provide an inclusive and dynamic environment for players of all backgrounds, including those using offline/cracked clients.
 
