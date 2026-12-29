@@ -7,8 +7,7 @@ Welcome to **BonkMC** — a vibrant, community-driven Minecraft server network o
 
 * **Java IP**: `play.bonkmc.net`
 * **Bedrock Port**: `19132`
-* **Supported Versions**: 1.20.x – Latest
-* **Player Capacity**: 500 slots
+* **Supported Versions**: 1.21.2 – Latest
 * **Website**: [bonkmc.net](https://bonkmc.net/)
 * **Store**: [https://bonkmc.tebex.io](https://bonkmc.tebex.io)
 * **Discord**: [Join Here](https://discord.gg/bonknetwork)
@@ -28,7 +27,7 @@ Bonk Network thrives on its active and welcoming community. Whether you're a bui
 
 ## 📂 GitHub Repositories
 
-This GitHub organization hosts various projects related to the BonkMC, including:
+This GitHub organization hosts various projects related to BonkMC, including:
 
 * **Server Plugins**: Custom plugins developed to enhance server functionality.
 * **Configuration Files**: Settings and configurations for optimal server performance.
